@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\Modul5_103022400061\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0850B8DF-0BC9-4120-BD7F-8A578BBFA052}|Modul5_103022400061\\Modul5_103022400061.csproj|d:\\modul5_103022400061\\modul5_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0850B8DF-0BC9-4120-BD7F-8A578BBFA052}|Modul5_103022400061\\Modul5_103022400061.csproj|solutionrelative:modul5_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6B4371EC-3392-B99A-2090-39C178ECBD20}|Modul5_103022400061\\Modul5_103022400061.csproj|d:\\modul5_103022400061\\modul5_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B4371EC-3392-B99A-2090-39C178ECBD20}|Modul5_103022400061\\Modul5_103022400061.csproj|solutionrelative:modul5_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B4371EC-3392-B99A-2090-39C178ECBD20}|Modul5_103022400061\\Modul5_103022400061.csproj|d:\\modul5_103022400061\\modul5_103022400061\\pemrosesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B4371EC-3392-B99A-2090-39C178ECBD20}|Modul5_103022400061\\Modul5_103022400061.csproj|solutionrelative:modul5_103022400061\\pemrosesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +18,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PemrosesData.cs",
+              "DocumentMoniker": "D:\\Modul5_103022400061\\Modul5_103022400061\\PemrosesData.cs",
+              "RelativeDocumentMoniker": "Modul5_103022400061\\PemrosesData.cs",
+              "ToolTip": "D:\\Modul5_103022400061\\Modul5_103022400061\\PemrosesData.cs",
+              "RelativeToolTip": "Modul5_103022400061\\PemrosesData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T23:56:52.329Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -28,7 +45,7 @@
               "RelativeDocumentMoniker": "Modul5_103022400061\\Program.cs",
               "ToolTip": "D:\\Modul5_103022400061\\Modul5_103022400061\\Program.cs",
               "RelativeToolTip": "Modul5_103022400061\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T23:44:43.533Z",
               "EditorCaption": ""
